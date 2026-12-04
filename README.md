@@ -21,7 +21,7 @@ places, and environments change over time.
 
 🎓 **Dissertation:** *Dynamic-Resilience: Spatiotemporal Human Mobility Dynamics for Urban Disaster Resilience Assessment*
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="11 journal articles · 9 talks and papers, including 3 at AAG · 7 awards · 10+ years of university teaching and research"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="11 journal articles · 9 talks and papers, including 3 at AAG · 8 awards · 10+ years of university teaching and research"></p>
 
 ### 🔬 Research areas
 
@@ -60,6 +60,7 @@ Bikeshare safety, traffic congestion, and public transport performance.
 
 | | |
 |:--:|:--|
+| 🎓 | **Dissertation Fellowship**, Texas A&M University, 2026–2027 |
 | 🥇 | **First Place**, Graduate Student Poster Competition, TxGIS Day 2026 |
 | 🎤 | **Dissertation proposal defended**, Texas A&M, Oct 2026 |
 | 📄 | **New first-author paper** in *Annals of GIS* (2026) on post-disaster business recovery |

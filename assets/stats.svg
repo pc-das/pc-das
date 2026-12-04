@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="11 journal articles, 9 conference talks and papers, 7 awards, 10+ years of university teaching and research">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="11 journal articles, 9 conference talks and papers, 8 awards, 10+ years of university teaching and research">
   <defs>
     <linearGradient id="cardbg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#11284A"/><stop offset="1" stop-color="#0B1A30"/>
@@ -32,8 +32,8 @@
   <g class="c c3" transform="translate(610 0)">
     <rect x="2" y="2" width="282" height="146" rx="14" fill="url(#cardbg)" stroke="#4FC3EF" stroke-opacity=".25" class="edge"/>
     <rect class="bar" x="26" y="122" width="80" height="3" rx="1.5" fill="#4FC3EF"/>
-    <text class="num" x="26" y="66">7</text><text class="lab" x="26" y="92">AWARDS</text>
-    <text class="sub" x="26" y="112">Kasperson Award · TxGIS 1st place</text>
+    <text class="num" x="26" y="66">8</text><text class="lab" x="26" y="92">AWARDS</text>
+    <text class="sub" x="26" y="112">Dissertation Fellowship · Kasperson</text>
   </g>
   <g class="c c4" transform="translate(915 0)">
     <rect x="2" y="2" width="282" height="146" rx="14" fill="url(#cardbg)" stroke="#4FC3EF" stroke-opacity=".25" class="edge"/>
