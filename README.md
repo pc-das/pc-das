@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://pcdas1993.github.io"><img src="assets/header.svg" width="100%" alt="Palash Chandra Das: Ph.D. Candidate in Geography, Texas A&M University. Geospatial intelligence for resilient cities, disaster recovery, healthy communities, safer mobility, and climate adaptation."></a>
+  <a href="https://pc-das.github.io"><img src="assets/header.svg" width="100%" alt="Palash Chandra Das: Ph.D. Candidate in Geography, Texas A&M University. Geospatial intelligence for resilient cities, disaster recovery, healthy communities, safer mobility, and climate adaptation."></a>
 </p>
 
 <p align="center">
-  <a href="https://pcdas1993.github.io"><img src="https://img.shields.io/badge/Website-pcdas1993.github.io-1F4E79?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://pc-das.github.io"><img src="https://img.shields.io/badge/Website-pc--das.github.io-1F4E79?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://scholar.google.com/citations?user=OmN7Hw4AAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
   <a href="https://www.linkedin.com/in/palash-chandra-das-6aa85b1b2/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.cityanalytics.info"><img src="https://img.shields.io/badge/CAI%20Lab-Texas%20A%26M-500000?style=for-the-badge" alt="City Analytics & Informatics Lab"></a>
@@ -85,7 +85,7 @@ Bikeshare safety, traffic congestion, and public transport performance.
 - Sarkar, S. K., Ekram, K. M. M., & **Das, P. C.** (2021). Spatial modeling of COVID-19 transmission in Bangladesh. *Spatial Information Research*, 29(5), 715–726. [DOI](https://doi.org/10.1007/s41324-021-00387-5)
 - **Das, P. C.**, Bintee, N. Z., Azad, A. K., & Roy, T. K. (2019). Traffic congestion induced cost of a road section: A study on Fulbarigate to Dakbangla midblock, Khulna. *Journal of Engineering Science*, 10(1), 103–112.
 
-Conference talks and papers are on the [website](https://pcdas1993.github.io/#publications).
+Conference talks and papers are on the [website](https://pc-das.github.io/#publications).
 </details>
 
 ### 🗺️ Featured projects
@@ -93,18 +93,18 @@ Conference talks and papers are on the [website](https://pcdas1993.github.io/#pu
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-<a href="https://pcdas1993.github.io"><img src="assets/website.jpg" alt="Screenshot of the personal academic website"></a><br>
-<b><a href="https://github.com/pcdas1993/pcdas1993.github.io">Personal website</a></b><br>
-<sub>Academic site with research, publications, and CV.<br>HTML · CSS · JavaScript · <a href="https://pcdas1993.github.io">Live ↗</a></sub>
+<a href="https://pc-das.github.io"><img src="assets/website.jpg" alt="Screenshot of the personal academic website"></a><br>
+<b><a href="https://github.com/pc-das/pc-das.github.io">Personal website</a></b><br>
+<sub>Academic site with research, publications, and CV.<br>HTML · CSS · JavaScript · <a href="https://pc-das.github.io">Live ↗</a></sub>
 </td>
 <td width="33%" valign="top" align="center">
-<a href="https://pcdas1993.github.io/WebGIS_geog478_Project/"><img src="assets/pocket-pantries.jpg" alt="Web map of pocket pantry locations on the Texas A&M campus"></a><br>
-<b><a href="https://github.com/pcdas1993/WebGIS_geog478_Project">Campus Pocket Pantries WebGIS</a></b><br>
-<sub>Interactive map of food access across Texas A&M.<br>Leaflet · JavaScript · <a href="https://pcdas1993.github.io/WebGIS_geog478_Project/">Live ↗</a></sub>
+<a href="https://pc-das.github.io/WebGIS_geog478_Project/"><img src="assets/pocket-pantries.jpg" alt="Web map of pocket pantry locations on the Texas A&M campus"></a><br>
+<b><a href="https://github.com/pc-das/WebGIS_geog478_Project">Campus Pocket Pantries WebGIS</a></b><br>
+<sub>Interactive map of food access across Texas A&M.<br>Leaflet · JavaScript · <a href="https://pc-das.github.io/WebGIS_geog478_Project/">Live ↗</a></sub>
 </td>
 <td width="33%" valign="top" align="center">
-<a href="https://github.com/pcdas1993/GEOG392_Project"><img src="assets/solar.svg" alt="Illustration of the solar suitability workflow"></a><br>
-<b><a href="https://github.com/pcdas1993/GEOG392_Project">Solar suitability automation</a></b><br>
+<a href="https://github.com/pc-das/GEOG392_Project"><img src="assets/solar.svg" alt="Illustration of the solar suitability workflow"></a><br>
+<b><a href="https://github.com/pc-das/GEOG392_Project">Solar suitability automation</a></b><br>
 <sub>Rooftop solar suitability from a DSM, automated.<br>Python · ArcPy</sub>
 </td>
 </tr>
