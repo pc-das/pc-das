@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Research themes: Human Mobility (urban activity, dynamic population); Disaster Resilience (business and urban recovery after disasters); Urban Heat (heat exposure and population dynamics); Spatial Modeling (GIS, remote sensing, and machine learning).">
+  <style>
+    text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+    .h{font-size:22px;font-weight:700;fill:#FFFFFF}
+    .s{font-size:16px;fill:#C9D6E8}
+    .ic{animation:bob 4s ease-in-out infinite}
+    .ic1{animation-delay:1s}.ic2{animation-delay:2s}.ic3{animation-delay:3s}
+    @keyframes bob{0%,100%{opacity:1}50%{opacity:.55}}
+    @media (prefers-reduced-motion: reduce){.ic{animation:none}}
+  </style>
+  <g transform="translate(0 0)">
+      <rect x="0.5" y="0.5" width="284" height="199" rx="14" fill="#0E213B" stroke="#4FC3EF" stroke-opacity=".35"/>
+      <g class="ic ic0" transform="translate(142.5 58)" fill="none" stroke="#4FC3EF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-14" r="9"/><path d="M-17 16 a17 17 0 0 1 34 0"/><circle cx="-24" cy="-6" r="7"/><path d="M-38 18 a14 14 0 0 1 20 -12"/><circle cx="24" cy="-6" r="7"/><path d="M38 18 a14 14 0 0 0 -20 -12"/></g>
+      <text x="142.5" y="122" text-anchor="middle" class="h">Human Mobility</text>
+      <text x="142.5" y="152" text-anchor="middle" class="s">Urban activity, dynamic</text>
+      <text x="142.5" y="174" text-anchor="middle" class="s">population</text>
+    </g><g transform="translate(305 0)">
+      <rect x="0.5" y="0.5" width="284" height="199" rx="14" fill="#0E213B" stroke="#4FC3EF" stroke-opacity=".35"/>
+      <g class="ic ic1" transform="translate(142.5 58)" fill="none" stroke="#4FC3EF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-26 -20 h52"/><path d="M-20 -10 h40"/><path d="M-13 0 h26"/><path d="M-8 10 h16"/><path d="M-3 20 h8"/></g>
+      <text x="142.5" y="122" text-anchor="middle" class="h">Disaster Resilience</text>
+      <text x="142.5" y="152" text-anchor="middle" class="s">Business and urban recovery</text>
+      <text x="142.5" y="174" text-anchor="middle" class="s">after disasters</text>
+    </g><g transform="translate(610 0)">
+      <rect x="0.5" y="0.5" width="284" height="199" rx="14" fill="#0E213B" stroke="#4FC3EF" stroke-opacity=".35"/>
+      <g class="ic ic2" transform="translate(142.5 58)" fill="none" stroke="#4FC3EF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-6 -24 a6 6 0 0 1 12 0 v26 a12 12 0 1 1 -12 0 z"/><circle cx="0" cy="12" r="5" fill="#4FC3EF"/><path d="M0 7 v-22"/><path d="M14 -18 h8 M14 -8 h8 M14 2 h8"/></g>
+      <text x="142.5" y="122" text-anchor="middle" class="h">Urban Heat</text>
+      <text x="142.5" y="152" text-anchor="middle" class="s">Heat exposure and</text>
+      <text x="142.5" y="174" text-anchor="middle" class="s">population dynamics</text>
+    </g><g transform="translate(915 0)">
+      <rect x="0.5" y="0.5" width="284" height="199" rx="14" fill="#0E213B" stroke="#4FC3EF" stroke-opacity=".35"/>
+      <g class="ic ic3" transform="translate(142.5 58)" fill="none" stroke="#4FC3EF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -24 L30 -10 L0 4 L-30 -10 Z"/><path d="M-30 2 L0 16 L30 2"/><path d="M-30 14 L0 28 L30 14"/></g>
+      <text x="142.5" y="122" text-anchor="middle" class="h">Spatial Modeling</text>
+      <text x="142.5" y="152" text-anchor="middle" class="s">GIS, remote sensing, and</text>
+      <text x="142.5" y="174" text-anchor="middle" class="s">machine learning</text>
+    </g>
+</svg>

@@ -1,5 +1,5 @@
-<p align="center">
-  <a href="https://pc-das.github.io"><img src="assets/header.svg" width="100%" alt="Palash Chandra Das: Ph.D. Candidate in Geography, Texas A&M University. Geospatial intelligence for resilient cities, disaster recovery, healthy communities, safer mobility, and climate adaptation."></a>
+﻿<p align="center">
+  <a href="https://pc-das.github.io"><img src="assets/banner.svg" width="100%" alt="Geospatial Data Science for Urban Disaster Resilience. Palash Chandra Das, Ph.D. Candidate in Geography, Texas A&M University."></a>
 </p>
 
 <p align="center">
@@ -10,107 +10,82 @@
   <a href="mailto:pcdas@tamu.edu"><img src="https://img.shields.io/badge/Email-pcdas%40tamu.edu-0E213B?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
 </p>
 
-<br>
+### ðŸ‘‹ About me
 
-### 👋 About
+Ph.D. candidate in Geography at **Texas A&M University**, advised by Dr. Heng Cai in the
+[City Analytics & Informatics Lab](https://www.cityanalytics.info). My research develops geospatial data science and
+human mobilityâ€“driven methods to understand **dynamic population, hazard exposure, and post-disaster recovery** in urban areas.
 
-Geospatial data scientist and urban planner, now a **Ph.D. Candidate in Geography at Texas A&M University** in the
-[City Analytics & Informatics Lab](https://www.cityanalytics.info). Research brings together **large-scale human mobility data,
-remote sensing, and machine learning** to understand how cities respond to and recover from disasters, and how people,
-places, and environments change over time.
+ðŸŽ“ **Dissertation:** *Dynamic-Resilience: Spatiotemporal Human Mobility Dynamics for Urban Disaster Resilience Assessment*
 
-🎓 **Dissertation:** *Dynamic-Resilience: Spatiotemporal Human Mobility Dynamics for Urban Disaster Resilience Assessment*
+### ðŸŽ¯ Research themes
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="11 journal articles · 9 talks and papers, including 3 at AAG · 8 awards · 10+ years of university teaching and research"></p>
+<p align="center"><img src="assets/themes.svg" width="100%" alt="Research themes: Human Mobility (urban activity, dynamic population); Disaster Resilience (business and urban recovery after disasters); Urban Heat (heat exposure and population dynamics); Spatial Modeling (GIS, remote sensing, and machine learning)."></p>
 
-### 🔬 Research areas
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🌪️ Disasters & human mobility**<br>
-Post-disaster business and healthcare visitation recovery measured with mobile phone location data.
-
-</td>
-<td width="50%" valign="top">
-
-**🌡️ Urban heat & population dynamics**<br>
-Hourly population estimates and dynamic heat exposure with dasymetric mapping.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**🛰️ Environment & remote sensing**<br>
-Groundwater potential, soil salinity, land-use change, and urban runoff with machine learning.
-
-</td>
-<td width="50%" valign="top">
-
-**🚲 Transportation**<br>
-Bikeshare safety, traffic congestion, and public transport performance.
-
-</td>
-</tr>
-</table>
-
-### 🏆 Highlights
-
-| | |
-|:--:|:--|
-| 🎓 | **Dissertation Fellowship**, Texas A&M University, 2026–2027 |
-| 🥇 | **First Place**, Graduate Student Poster Competition, TxGIS Day 2026 |
-| 🎤 | **Dissertation proposal defended**, Texas A&M, Oct 2026 |
-| 📄 | **New first-author paper** in *Annals of GIS* (2026) on post-disaster business recovery |
-| 🏅 | **Jeanne X. Kasperson Student Paper Award**, AAG Annual Meeting 2025 |
-
-### 📚 Selected publications
-
-- **Das, P. C.**, Cai, H., Tian, H., Sumiya, N. N., Mandal, D., & Deng, C. (2026). Rapid assessment of post-disaster business visitation recovery and its evolving drivers using mobile phone location data. ***Annals of GIS***. [![DOI](https://img.shields.io/badge/DOI-10.1080%2F19475683.2026.2751813-1F4E79?style=flat-square)](https://doi.org/10.1080/19475683.2026.2751813)
-- Lin, B., Cai, H., Tian, H., Fu, D., **Das, P. C.**, Sumiya, N. N., & Yin, Z. (2026). Quantifying healthcare visitation disruptions using mobile phone location data during disasters: A case study of Hurricane Beryl. ***Progress in Disaster Science***, 31, 100623. [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.pdisas.2026.100623-1F4E79?style=flat-square)](https://doi.org/10.1016/j.pdisas.2026.100623)
-- Sarkar, S. K., Rudra, R. R., Talukdar, S., **Das, P. C.**, et al. (2024). Future groundwater potential mapping using machine learning algorithms and climate change scenarios in Bangladesh. ***Scientific Reports***, 14, 10328. [![DOI](https://img.shields.io/badge/DOI-10.1038%2Fs41598--024--60560--2-1F4E79?style=flat-square)](https://doi.org/10.1038/s41598-024-60560-2)
-- **Das, P. C.**, & Esraz-Ul-Zannat, M. (2022). Assessing the impacts of land use–land cover changes on direct surface runoff: A remote sensing approach in Khulna City. ***Water Science and Technology***, 85(10), 3122–3144. [![DOI](https://img.shields.io/badge/DOI-10.2166%2Fwst.2022.097-1F4E79?style=flat-square)](https://doi.org/10.2166/wst.2022.097)
-
-<details>
-<summary><b>More journal articles (7)</b></summary>
-<br>
-
-- Sarkar, S. K., Saroar, M. M., **Das, P. C.**, et al. (2023). Artificial neural network-based land use-specific carbon patterns and their effects on land surface temperature as a result of the Rohingya refugee influx. *IEEE Access*, 11, 142964–142978. [DOI](https://doi.org/10.1109/ACCESS.2023.3340983)
-- Sarkar, S. K., Rudra, R. R., Sohan, A. R., **Das, P. C.**, et al. (2023). Coupling of machine learning and remote sensing for soil salinity mapping in coastal area of Bangladesh. *Scientific Reports*, 13, 17056. [DOI](https://doi.org/10.1038/s41598-023-44132-4)
-- Sarkar, S. K., Rudra, R. R., Nur, M. S., & **Das, P. C.** (2023). Partial least-squares regression for soil salinity mapping in Bangladesh. *Ecological Indicators*, 154, 110825. [DOI](https://doi.org/10.1016/j.ecolind.2023.110825)
-- Sarkar, S. K., Shabab, K. R., **Das, P. C.**, & Zaki, M. H. (2023). Investigating the spatial collision factors associated with bikeshare crashes at Washington, D.C. *Spatial Information Research*, 31(1), 91–99. [DOI](https://doi.org/10.1007/s41324-022-00477-y)
-- Sarkar, S. K., Esraz-Ul-Zannat, M., **Das, P. C.**, & Ekram, K. M. E. (2022). Delineating the groundwater potential zones in Bangladesh. *Water Supply*, 22(4), 4500–4516. [DOI](https://doi.org/10.2166/ws.2022.113)
-- Sarkar, S. K., Ekram, K. M. M., & **Das, P. C.** (2021). Spatial modeling of COVID-19 transmission in Bangladesh. *Spatial Information Research*, 29(5), 715–726. [DOI](https://doi.org/10.1007/s41324-021-00387-5)
-- **Das, P. C.**, Bintee, N. Z., Azad, A. K., & Roy, T. K. (2019). Traffic congestion induced cost of a road section: A study on Fulbarigate to Dakbangla midblock, Khulna. *Journal of Engineering Science*, 10(1), 103–112.
-
-Conference talks and papers are on the [website](https://pc-das.github.io/#publications).
-</details>
-
-### 🗺️ Featured projects
+### ðŸš€ Featured projects
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center">
-<a href="https://pc-das.github.io"><img src="assets/website.jpg" alt="Screenshot of the personal academic website"></a><br>
-<b><a href="https://github.com/pc-das/pc-das.github.io">Personal website</a></b><br>
-<sub>Academic site with research, publications, and CV.<br>HTML · CSS · JavaScript · <a href="https://pc-das.github.io">Live ↗</a></sub>
+<td width="33%" valign="top">
+<a href="https://doi.org/10.1080/19475683.2026.2751813"><img src="assets/business-recovery.jpg" alt="Business density in the Houston area before Winter Storm Uri and two days after"></a><br>
+<b><a href="https://doi.org/10.1080/19475683.2026.2751813">Business Recovery (Houston)</a></b><br>
+<sub>Postâ€“Winter Storm Uri business recovery measured with mobile phone location data.</sub><br>
+<img src="https://img.shields.io/badge/Python-E8EEF6?style=flat-square" alt="Python"> <img src="https://img.shields.io/badge/ArcGIS-E8EEF6?style=flat-square" alt="ArcGIS"> <img src="https://img.shields.io/badge/Spatial%20modeling-E8EEF6?style=flat-square" alt="Spatial modeling"><br>
+<sub><a href="https://doi.org/10.1080/19475683.2026.2751813">Paper â†—</a> Â· <a href="https://pc-das.github.io/#study1-video">Video â†—</a></sub>
 </td>
-<td width="33%" valign="top" align="center">
+<td width="33%" valign="top">
 <a href="https://pc-das.github.io/WebGIS_geog478_Project/"><img src="assets/pocket-pantries.jpg" alt="Web map of pocket pantry locations on the Texas A&M campus"></a><br>
-<b><a href="https://github.com/pc-das/WebGIS_geog478_Project">Campus Pocket Pantries WebGIS</a></b><br>
-<sub>Interactive map of food access across Texas A&M.<br>Leaflet · JavaScript · <a href="https://pc-das.github.io/WebGIS_geog478_Project/">Live ↗</a></sub>
+<b><a href="https://github.com/pc-das/WebGIS_geog478_Project">Campus Pocket Pantries</a></b><br>
+<sub>Interactive WebGIS to locate and explore pocket pantries on campus.</sub><br>
+<img src="https://img.shields.io/badge/WebGIS-E8EEF6?style=flat-square" alt="WebGIS"> <img src="https://img.shields.io/badge/Leaflet-E8EEF6?style=flat-square" alt="Leaflet"> <img src="https://img.shields.io/badge/JavaScript-E8EEF6?style=flat-square" alt="JavaScript"><br>
+<sub><a href="https://pc-das.github.io/WebGIS_geog478_Project/">Live map â†—</a> Â· <a href="https://github.com/pc-das/WebGIS_geog478_Project">Code â†—</a></sub>
 </td>
-<td width="33%" valign="top" align="center">
+<td width="33%" valign="top">
 <a href="https://github.com/pc-das/GEOG392_Project"><img src="assets/solar.svg" alt="Illustration of the solar suitability workflow"></a><br>
-<b><a href="https://github.com/pc-das/GEOG392_Project">Solar suitability automation</a></b><br>
-<sub>Rooftop solar suitability from a DSM, automated.<br>Python · ArcPy</sub>
+<b><a href="https://github.com/pc-das/GEOG392_Project">Solar Suitability Automation</a></b><br>
+<sub>Rooftop solar suitability from a digital surface model, automated.</sub><br>
+<img src="https://img.shields.io/badge/Python-E8EEF6?style=flat-square" alt="Python"> <img src="https://img.shields.io/badge/ArcPy-E8EEF6?style=flat-square" alt="ArcPy"> <img src="https://img.shields.io/badge/Raster%20analysis-E8EEF6?style=flat-square" alt="Raster analysis"><br>
+<sub><a href="https://github.com/pc-das/GEOG392_Project">Code â†—</a></sub>
 </td>
 </tr>
 </table>
 
-### 🧰 Tools
+<table>
+<tr>
+<td width="42%" valign="top">
+
+### ðŸ† Selected achievements
+
+ðŸŽ“ **Dissertation Fellowship**<br>
+<sub>Texas A&M University, 2026â€“2027</sub>
+
+ðŸ… **Jeanne X. Kasperson Student Paper Award**<br>
+<sub>AAG Annual Meeting, 2025</sub>
+
+ðŸ¥‡ **First Place, Graduate Student Poster Competition**<br>
+<sub>TxGIS Day, 2026</sub>
+
+</td>
+<td width="58%" valign="top">
+
+### ðŸ“š Selected publications
+
+ðŸ“„ **Rapid assessment of post-disaster business visitation recovery and its evolving drivers using mobile phone location data**<br>
+<sub>**Das, P. C.**, et al. Â· *Annals of GIS*, 2026 Â· [DOI](https://doi.org/10.1080/19475683.2026.2751813)</sub>
+
+ðŸ“„ **Quantifying healthcare visitation disruptions using mobile phone location data during disasters: Hurricane Beryl**<br>
+<sub>Lin, B., â€¦, **Das, P. C.**, et al. Â· *Progress in Disaster Science*, 2026 Â· [DOI](https://doi.org/10.1016/j.pdisas.2026.100623)</sub>
+
+ðŸ“„ **Assessing the impacts of land useâ€“land cover changes on direct surface runoff in Khulna City**<br>
+<sub>**Das, P. C.**, & Esraz-Ul-Zannat, M. Â· *Water Science and Technology*, 2022 Â· [DOI](https://doi.org/10.2166/wst.2022.097)</sub>
+
+<sub>[View all publications â†’](https://pc-das.github.io/#publications)</sub>
+
+</td>
+</tr>
+</table>
+
+### ðŸ§° Technical skills
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -126,11 +101,12 @@ Conference talks and papers are on the [website](https://pc-das.github.io/#publi
 <img src="https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white" alt="QGIS">
 <img src="https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Earth Engine">
 <img src="https://img.shields.io/badge/ERDAS%20Imagine-6A4C93?style=flat-square" alt="ERDAS Imagine">
+<img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet">
 <img src="https://img.shields.io/badge/Machine%20learning-0E213B?style=flat-square" alt="Machine learning">
 <img src="https://img.shields.io/badge/Spatial%20statistics-0E213B?style=flat-square" alt="Spatial statistics">
 <img src="https://img.shields.io/badge/Dasymetric%20mapping-0E213B?style=flat-square" alt="Dasymetric mapping">
 </p>
 
-**Data:** mobile phone location data · Census/ACS · LandScan USA · Landsat · NLCD · Daymet · gridMET
+**Data:** mobile phone location data Â· Census/ACS Â· LandScan USA Â· Landsat Â· NLCD Â· Daymet Â· gridMET
 
 <p align="center"><img src="assets/footer.svg" width="100%" alt=""></p>
